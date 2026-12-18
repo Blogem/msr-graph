@@ -29,7 +29,7 @@ COPY webapp/ ./
 RUN npm run build
 
 # ---- builder -----------------------------------------------------------
-FROM golang:1.26 AS builder
+FROM golang:1.27 AS builder
 
 WORKDIR /src
 
