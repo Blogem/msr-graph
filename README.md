@@ -1,3 +1,7 @@
+> **Archived:** POC clean up
+>
+> This repository is archived and no longer maintained. It is kept for reference only.
+
 # MSR Knowledge-Graph POC
 
 A proof-of-concept knowledge graph for molten-salt reactor (MSR) chemistry: a
